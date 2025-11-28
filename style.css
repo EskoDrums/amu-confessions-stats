@@ -1,0 +1,71 @@
+body {
+    margin: 0;
+    padding: 0;
+    background: radial-gradient(circle at top, #0f0c29, #302b63, #24243e);
+    color: white;
+    font-family: "Poppins", sans-serif;
+    overflow-x: hidden;
+}
+
+.hero {
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.title {
+    font-size: 3rem;
+    font-weight: 800;
+    text-shadow: 0 0 25px #ff00ff;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    opacity: 0.7;
+}
+
+.stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+    gap: 25px;
+    padding: 40px;
+}
+
+.card {
+    padding: 25px;
+    background: rgba(255,255,255,0.1);
+    border-radius: 16px;
+    backdrop-filter: blur(10px);
+    box-shadow: 0 0 15px rgba(255,255,255,0.2);
+    text-align: center;
+    transition: transform 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px #ff00aa;
+}
+
+.value {
+    font-size: 2.5rem;
+    font-weight: 900;
+    margin-top: 10px;
+    color: #00ffea;
+    text-shadow: 0 0 20px #00fff2;
+}
+
+.chart-container {
+    width: 90%;
+    max-width: 900px;
+    background: rgba(255,255,255,0.1);
+    margin: 40px auto;
+    padding: 25px;
+    border-radius: 20px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 0 25px rgba(255,255,255,0.2);
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    opacity: 0.5;
+}
